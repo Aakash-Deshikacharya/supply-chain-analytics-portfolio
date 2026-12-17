@@ -19,4 +19,9 @@ This section contains practical Excel projects based on real-world Operations & 
 
 ---
 
-Projects will be added below.
+## Projects
+
+| Project | Status |
+|---------|--------|
+| [Inventory Management Dashboard](Inventory-Management-Dashboard/) | ✅ Completed — ⚠️ portfolio completion required: workbook and screenshots not yet added |
+| [Inventory & Stock Health Analysis](Inventory-Stock-Health-Analysis/) | 🚧 In Progress |

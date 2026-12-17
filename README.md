@@ -39,6 +39,15 @@ Each project is based on real-world business scenarios and demonstrates analytic
 
 ---
 
+# 📁 Projects
+
+| Project | Tools | Status |
+|---------|-------|--------|
+| [Inventory Management Dashboard](01_Excel/Inventory-Management-Dashboard/) | Excel | ✅ Completed — ⚠️ portfolio completion required: workbook and screenshots not yet added |
+| [Inventory & Stock Health Analysis](01_Excel/Inventory-Stock-Health-Analysis/) | Excel (SQL to follow later) | 🚧 In Progress |
+
+---
+
 # 📂 Portfolio Roadmap
 
 | Section | Status |
